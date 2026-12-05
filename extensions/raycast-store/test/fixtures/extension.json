@@ -1,0 +1,89 @@
+{
+  "id": "89648e03-cceb-4205-9f40-75fcb039a4c6",
+  "name": "github",
+  "title": "GitHub",
+  "description": "Search GitHub repositories, create and merge pull requests, manage issues and Actions workflows, and track your GitHub notifications.",
+  "author": {
+    "name": "Thomas Lombart",
+    "handle": "thomaslombart",
+    "avatar": "https://files.raycast.com/goncaog0hpye49ez4racdnrwcoaj"
+  },
+  "owner": {
+    "name": "Raycast",
+    "handle": "raycast",
+    "avatar": "https://files.raycast.com/xr57mqo1x6k3rpb0j29xn7acgf72"
+  },
+  "status": "active",
+  "store_url": "https://www.raycast.com/raycast/github",
+  "download_count": 229375,
+  "commit_sha": "00ddc630b0c8ba7e3136fff1ad5b200796a6ef65",
+  "categories": ["Developer Tools", "Productivity", "AI Extensions"],
+  "platforms": ["macOS", "Windows"],
+  "icons": {
+    "light": "https://files.raycast.com/974gcuso5hwo8sst1v52j8j0znrm",
+    "dark": "https://files.raycast.com/f0k0zhdlj42v6f1m23sgg9jg0vmy"
+  },
+  "commands": [
+    {
+      "name": "create-branch",
+      "title": "Create Branch",
+      "subtitle": "",
+      "description": "Create a branch in one of your GitHub repositories",
+      "mode": "view",
+      "disabled_by_default": true
+    },
+    {
+      "name": "my-pull-requests",
+      "title": "My Pull Requests",
+      "subtitle": "",
+      "description": "List pull requests you created, participated in, or were mentioned in.",
+      "mode": "view",
+      "disabled_by_default": false
+    },
+    {
+      "name": "search-pull-requests",
+      "title": "Search Pull Requests",
+      "subtitle": "",
+      "description": "Search recent pull requests globally in all repositories.",
+      "mode": "view",
+      "disabled_by_default": false
+    }
+  ],
+  "tools": [
+    {
+      "name": "close-issue",
+      "title": "Close Issue",
+      "description": "Close the issue with provided reason"
+    },
+    {
+      "name": "reopen-issue",
+      "title": "Reopen Issue",
+      "description": "Reopen Issue"
+    }
+  ],
+  "created_at": 1668614317,
+  "updated_at": 1796131055,
+  "source_url": "https://github.com/raycast/extensions/tree/00ddc630b0c8ba7e3136fff1ad5b200796a6ef65/extensions/github/",
+  "readme_url": "https://github.com/raycast/extensions/tree/00ddc630b0c8ba7e3136fff1ad5b200796a6ef65/extensions/github/README.md",
+  "is_new": false,
+  "metadata": [
+    "https://files.raycast.com/fs3p2qjqpptgouwm2yd9rw33xain",
+    "https://files.raycast.com/cv0sojtwxz8gn7rp5rx4pb1r266h"
+  ],
+  "changelog": {
+    "versions": [
+      {
+        "title": "Consistent GitHub Icon Size",
+        "title_link": null,
+        "date": "2026-11-21",
+        "markdown": "- The extension icon now matches GitHub Gist in light and dark appearances."
+      },
+      {
+        "title": "Fix AI Chat Mention Icons",
+        "title_link": null,
+        "date": "2026-11-12",
+        "markdown": "- Make pull request and issue icons readable in dark mode in the AI Chat `@` menu and mention pills."
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "data": [
+    {
+      "id": "89648e03-cceb-4205-9f40-75fcb039a4c6",
+      "name": "github",
+      "title": "GitHub",
+      "description": "Search GitHub repositories, create and merge pull requests, manage issues and Actions workflows, and track your GitHub notifications.",
+      "author": {
+        "name": "Thomas Lombart",
+        "handle": "thomaslombart",
+        "avatar": "https://files.raycast.com/goncaog0hpye49ez4racdnrwcoaj"
+      },
+      "owner": {
+        "name": "Raycast",
+        "handle": "raycast",
+        "avatar": "https://files.raycast.com/xr57mqo1x6k3rpb0j29xn7acgf72"
+      },
+      "status": "active",
+      "store_url": "https://www.raycast.com/raycast/github",
+      "download_count": 229375,
+      "commit_sha": "00ddc630b0c8ba7e3136fff1ad5b200796a6ef65",
+      "categories": ["Developer Tools", "Productivity", "AI Extensions"],
+      "platforms": ["macOS", "Windows"],
+      "icons": {
+        "light": "https://files.raycast.com/974gcuso5hwo8sst1v52j8j0znrm",
+        "dark": "https://files.raycast.com/f0k0zhdlj42v6f1m23sgg9jg0vmy"
+      },
+      "commands": [
+        {
+          "name": "create-branch",
+          "title": "Create Branch",
+          "subtitle": "",
+          "description": "Create a branch in one of your GitHub repositories",
+          "mode": "view",
+          "disabled_by_default": true
+        },
+        {
+          "name": "my-pull-requests",
+          "title": "My Pull Requests",
+          "subtitle": "",
+          "description": "List pull requests you created, participated in, or were mentioned in.",
+          "mode": "view",
+          "disabled_by_default": false
+        },
+        {
+          "name": "search-pull-requests",
+          "title": "Search Pull Requests",
+          "subtitle": "",
+          "description": "Search recent pull requests globally in all repositories.",
+          "mode": "view",
+          "disabled_by_default": false
+        }
+      ],
+      "tools": [
+        {
+          "name": "close-issue",
+          "title": "Close Issue",
+          "description": "Close the issue with provided reason"
+        },
+        {
+          "name": "reopen-issue",
+          "title": "Reopen Issue",
+          "description": "Reopen Issue"
+        }
+      ],
+      "created_at": 1668614317,
+      "updated_at": 1796131055,
+      "source_url": "https://github.com/raycast/extensions/tree/00ddc630b0c8ba7e3136fff1ad5b200796a6ef65/extensions/github/",
+      "readme_url": "https://github.com/raycast/extensions/tree/00ddc630b0c8ba7e3136fff1ad5b200796a6ef65/extensions/github/README.md",
+      "is_new": false
+    },
+    {
+      "id": "f47825ac-b3b4-459a-a5c1-1c26f5b329a9",
+      "name": "github-repository-search",
+      "title": "GitHub Repository Search",
+      "description": "Search GitHub repositories, reopen recently visited ones, open issues, pull requests and releases, and copy clone commands.",
+      "author": {
+        "name": "Thomas Paul Mann",
+        "handle": "thomas",
+        "avatar": "https://files.raycast.com/0pxp15wpgafuv7tspd7lbrubag0m"
+      },
+      "owner": {
+        "name": "Thomas Paul Mann",
+        "handle": "thomas",
+        "avatar": "https://files.raycast.com/0pxp15wpgafuv7tspd7lbrubag0m"
+      },
+      "status": "active",
+      "store_url": "https://www.raycast.com/thomas/github-repository-search",
+      "download_count": 18258,
+      "commit_sha": "e38232e713cc42a58cac81b8d3af9261fd1624e5",
+      "categories": ["Developer Tools"],
+      "platforms": ["macOS"],
+      "icons": {
+        "light": "https://files.raycast.com/8abqhvc7rmrq4490hto8xsb10v2p",
+        "dark": "https://files.raycast.com/nni3sdtc7x9e82dlrjfmpdlp8ck6"
+      },
+      "commands": [
+        {
+          "name": "index",
+          "title": "Search Repositories",
+          "subtitle": "GitHub",
+          "description": "Search repositories on GitHub and open previously visited ones faster.",
+          "mode": "view",
+          "disabled_by_default": false
+        }
+      ],
+      "tools": [],
+      "created_at": 1634916202,
+      "updated_at": 1795211278,
+      "source_url": "https://github.com/raycast/extensions/tree/e38232e713cc42a58cac81b8d3af9261fd1624e5/extensions/github-repository-search/",
+      "readme_url": null,
+      "is_new": false
+    },
+    {
+      "id": "62ba118b-1895-4c2f-9d04-b1830d4b501d",
+      "name": "github-copilot",
+      "title": "GitHub Copilot",
+      "description": "Delegate coding tasks to the GitHub Copilot coding agent, assign issues to Copilot, track its tasks and pull requests and check your Copilot usage.",
+      "author": {
+        "name": "Tim Rogers",
+        "handle": "timrogers",
+        "avatar": "https://files.raycast.com/xscgxrz9xkylq84wm53ka7bekfbk"
+      },
+      "owner": {
+        "name": "GitHub",
+        "handle": "github",
+        "avatar": "https://files.raycast.com/hcq78tucxwf6i4ttvkfxfgdfxn4l"
+      },
+      "status": "active",
+      "store_url": "https://www.raycast.com/github/github-copilot",
+      "download_count": 12141,
+      "commit_sha": "f71d9c4b73795d67f166a416ef08eb8cf0261d72",
+      "categories": ["Developer Tools", "Productivity", "AI Extensions"],
+      "platforms": ["macOS", "Windows"],
+      "icons": {
+        "light": "https://files.raycast.com/kaza34ysup7xh3i5e7wwzo2nmsk7",
+        "dark": "https://files.raycast.com/9z40rn6ougggphjk109sbr3cxp75"
+      },
+      "commands": [
+        {
+          "name": "view-tasks",
+          "title": "View Tasks",
+          "subtitle": "GitHub Copilot",
+          "description": "Track Copilot coding agent tasks",
+          "mode": "view",
+          "disabled_by_default": false
+        },
+        {
+          "name": "create-task",
+          "title": "Create Task",
+          "subtitle": "GitHub Copilot",
+          "description": "Delegate a task to Copilot coding agent to work on in the background",
+          "mode": "view",
+          "disabled_by_default": false
+        },
+        {
+          "name": "assign-issue",
+          "title": "Assign Issue to Copilot",
+          "subtitle": "GitHub Copilot",
+          "description": "Assign an open issue to Copilot coding agent",
+          "mode": "view",
+          "disabled_by_default": false
+        }
+      ],
+      "tools": [
+        {
+          "name": "create-task",
+          "title": "Create GitHub Copilot Task",
+          "description": "Creates a GitHub Copilot coding task with a prompt, repository, and optional branch. If no branch is provided, uses the default branch of the repository."
+        },
+        {
+          "name": "search-repositories",
+          "title": "Search GitHub Repositories",
+          "description": "Searches for GitHub repositories. Can search recent repositories, repositories by owner, or use a query filter to find repositories."
+        }
+      ],
+      "created_at": 1756400628,
+      "updated_at": 1795796832,
+      "source_url": "https://github.com/raycast/extensions/tree/f71d9c4b73795d67f166a416ef08eb8cf0261d72/extensions/github-copilot/",
+      "readme_url": "https://github.com/raycast/extensions/tree/f71d9c4b73795d67f166a416ef08eb8cf0261d72/extensions/github-copilot/README.md",
+      "is_new": false
+    },
+    {
+      "id": "d8478aa0-0f68-4bbe-8f24-bd82a37b5ba6",
+      "name": "winget",
+      "title": "WinGet",
+      "description": "Search, install, upgrade and uninstall Windows packages with WinGet, list installed and upgradable apps, and export or import package lists.",
+      "author": {
+        "name": "Eray Ercan",
+        "handle": "eray_ercan",
+        "avatar": "https://files.raycast.com/6a4sdik5hej14ge7unuhcsa8sjg1"
+      },
+      "owner": {
+        "name": "Eray Ercan",
+        "handle": "eray_ercan",
+        "avatar": "https://files.raycast.com/6a4sdik5hej14ge7unuhcsa8sjg1"
+      },
+      "status": "active",
+      "store_url": "https://www.raycast.com/eray_ercan/winget",
+      "download_count": 1146,
+      "commit_sha": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+      "categories": ["Developer Tools", "System"],
+      "platforms": ["Windows"],
+      "icons": {
+        "light": "https://files.raycast.com/qupbxaw06kf1nx7f1dgc42oe3be1",
+        "dark": null
+      },
+      "commands": [
+        {
+          "name": "search",
+          "title": "Search Packages",
+          "subtitle": "WinGet",
+          "description": "Search and install WinGet packages",
+          "mode": "view",
+          "disabled_by_default": false
+        },
+        {
+          "name": "installed",
+          "title": "Show Installed",
+          "subtitle": "WinGet",
+          "description": "List installed WinGet packages",
+          "mode": "view",
+          "disabled_by_default": false
+        },
+        {
+          "name": "upgradable",
+          "title": "Show Upgradable",
+          "subtitle": "WinGet",
+          "description": "List packages with available updates",
+          "mode": "view",
+          "disabled_by_default": false
+        }
+      ],
+      "tools": [],
+      "created_at": 1775976569,
+      "updated_at": 1794974857,
+      "source_url": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/winget/",
+      "readme_url": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/winget/README.md",
+      "is_new": false
+    },
+    {
+      "id": "56a2815e-83a0-44c6-8f3c-04ef778f3298",
+      "name": "spotify-beta",
+      "title": "Spotify Beta",
+      "description": "Deprecated Spotify Player beta. Run the Update command to install the supported Spotify Player extension.",
+      "author": {
+        "name": "Artem Konovalov",
+        "handle": "mattisssa",
+        "avatar": "https://files.raycast.com/xvcjietexbihjldbhpyqk5nd7wih"
+      },
+      "owner": {
+        "name": "Artem Konovalov",
+        "handle": "mattisssa",
+        "avatar": "https://files.raycast.com/xvcjietexbihjldbhpyqk5nd7wih"
+      },
+      "status": "deprecated",
+      "store_url": "https://www.raycast.com/mattisssa/spotify-beta",
+      "download_count": 4130,
+      "commit_sha": "f8e165c85832e16d9c24152bbb98b4871b954fc8",
+      "categories": [],
+      "platforms": null,
+      "icons": {
+        "light": "https://files.raycast.com/sldek0agtnrje34pwdwd3laaut7z",
+        "dark": null
+      },
+      "commands": [
+        {
+          "name": "update",
+          "title": "Update",
+          "subtitle": "",
+          "description": "Update to the production version of the Spotify extension.",
+          "mode": "view",
+          "disabled_by_default": false
+        }
+      ],
+      "tools": [],
+      "created_at": 1681298998,
+      "updated_at": 1795005437,
+      "source_url": "https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/spotify-beta/",
+      "readme_url": "https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/spotify-beta/README.md",
+      "is_new": false
+    },
+    {
+      "id": "broken",
+      "name": "broken"
+    }
+  ],
+  "total_results": 64
+}
