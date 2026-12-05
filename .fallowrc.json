@@ -1,0 +1,5 @@
+{
+  "$schema": "https://fallow.tools/schema.json",
+  "entry": ["extensions/*/src/*.tsx"],
+  "minimumVersion": "3.34.0"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "tinycast-extensions",
+  "private": true,
+  "workspaces": [
+    "extensions/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "prepare": "skills-npm --agents claude-code,fx,pi --yes",
+    "fallow": "fallow"
+  },
+  "devDependencies": {
+    "@effect/vitest": "^4.2.0",
+    "fallow": "^3.53.0",
+    "skills-npm": "^4.2.0",
+    "vite-plus": "^1.9.0"
+  }
+}
